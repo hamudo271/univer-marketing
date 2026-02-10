@@ -40,7 +40,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/30">
+        <div className="mt-12 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-text-secondary">
           <p>Copyright ⓒ 2024 UNIVERLAB MEDIA. All Rights Reserved.</p>
           <div className="flex gap-6">
             <Link to="/policy" className="hover:text-white transition-colors">Terms of Use</Link>

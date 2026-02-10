@@ -36,7 +36,7 @@ const scaleOnHover = {
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-bg-primary transition-colors duration-500 border-b border-black/10 dark:border-white/10">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-bg-primary transition-colors duration-500 border-b border-border-primary">
       <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2071&auto=format&fit=crop')] bg-cover bg-center opacity-5 dark:opacity-20 mix-blend-overlay" />
       <div className="container mx-auto px-6 relative z-10 text-center">
         <motion.div 
@@ -45,14 +45,14 @@ const HeroSection = () => {
           transition={{ delay: 0.2, duration: 0.8 }}
           className="mb-8 inline-block px-6 py-2 rounded-full border border-accent-primary/30 bg-accent-primary/5 text-accent-primary font-bold tracking-widest uppercase text-sm"
         >
-          Video Editing Agency
+          Total Marketing Solution
         </motion.div>
-        <h1 className="text-6xl md:text-9xl font-black text-text-primary mb-8 leading-[0.9] tracking-tighter">
+        <h1 className="text-5xl md:text-8xl font-black text-text-primary mb-8 leading-[1.1] tracking-tighter">
           <TextReveal delay={0.4}>
-            UNIVERLAB <br />
+            비즈니스 성장을 위한 <br />
           </TextReveal>
           <TextReveal delay={0.6}>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-500 dark:to-purple-500">MEDIA.</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-500 dark:to-purple-500">크리에이티브 파트너.</span>
           </TextReveal>
         </h1>
         <motion.p 
@@ -61,8 +61,8 @@ const HeroSection = () => {
           transition={{ delay: 0.8, duration: 1 }}
           className="text-xl md:text-2xl text-text-secondary max-w-3xl mx-auto leading-relaxed font-medium mb-12"
         >
-          영상 편집 대행: 영상은 이미 찍어뒀는데, 편집이랑 디자인만 전문적으로 맡기고 싶을 때 선택하시면 되십니다.<br className="hidden md:block" />
-          단순 편집이 아니라 성과에 초점을 맞춰서 진행해 드립니다.
+          단순 제작을 넘어, 기획부터 마케팅 성과까지 책임지는<br className="hidden md:block" />
+          유니버랩만의 올인원 솔루션을 경험하세요.
         </motion.p>
         
         <motion.div
@@ -100,159 +100,151 @@ const Marquee = () => {
 
 const SecretsSection = () => {
   const secrets = [
-    {
-      title: "잘팔리는 영상만 취급합니다",
-      desc: "단순히 예쁜 영상이 아닌, 시청자의 행동을 유도하고 구매로 이어지는 '성과 중심'의 영상을 제작합니다."
-    },
-    {
-      title: "유니버랩 미디어와 함께합니다",
-      desc: "11만, 3만, 1만 유튜브 채널을 직접 운영하며 얻은 노하우로 클라이언트의 성장을 함께 고민합니다."
-    },
-    {
-      title: "실제 후기입니다",
-      desc: "소비자 중심 경영철칙을 바탕으로 수많은 클라이언트와 신뢰를 쌓아가고 있습니다."
-    }
+    { title: "철저한 시장 분석 (Market Fit)", desc: "감으로 만드는 콘텐츠는 실패합니다. 경쟁사 분석과 타겟 오디언스 니즈 파악을 통해 '터질 수밖에 없는' 기획을 설계합니다." },
+    { title: "데이터 기반 의사결정 (Data Driven)", desc: "모든 크리에이티브는 데이터에서 출발합니다. 시청 지속 시간, 이탈 구간, 클릭률(CTR) 데이터를 분석하여 성과를 최적화합니다." },
+    { title: "전환율 최적화 (Conversion)", desc: "단순 조회수뿐만 아니라, 실제 구매와 문의로 이어지는 '전환(Conversion)'에 집중합니다. 비즈니스 성장이 우리의 유일한 목표입니다." }
   ];
 
   return (
-    <section className="py-32 bg-bg-primary border-b border-black/10 dark:border-white/10">
-      <div className="container mx-auto px-6">
-        <div className="mb-24">
-          <motion.span 
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-accent-primary font-bold tracking-widest uppercase block mb-4"
-          >
-            Why Us
-          </motion.span>
-          <motion.h2 
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-4xl md:text-7xl font-black text-text-primary mb-8"
-          >
-            유니버랩 미디어의<br />
-            비결은 무엇일까요?
-          </motion.h2>
-        </div>
-        
+    <section className="relative py-40 bg-black text-white overflow-hidden">
+       {/* Ambient Light */}
+       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-indigo-600/10 rounded-full blur-[120px] pointer-events-none" />
+
+      <div className="container mx-auto px-6 relative z-10">
         <motion.div 
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8"
+          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
+          className="mb-24 flex flex-col items-center text-center"
         >
-          {secrets.map((secret, index) => (
+          <div className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm mb-6">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400 font-bold tracking-widest uppercase text-sm">
+              Core Competency
+            </span>
+          </div>
+          <h2 className="text-5xl md:text-7xl font-black mb-8 leading-tight">
+            성공하는 브랜드의<br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-500">숨겨진 마케팅 공식</span>
+          </h2>
+        </motion.div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {secrets.map((item, index) => (
             <motion.div 
-              key={index} 
-              variants={fadeInUp}
-              whileHover="hover"
-              className="p-10 border border-black/10 dark:border-white/10 rounded-3xl hover:bg-bg-secondary transition-colors duration-300 bg-bg-primary"
+              key={index}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.2 }}
+              className="group relative p-10 rounded-[2.5rem] bg-gradient-to-b from-white/10 to-white/5 border border-white/10 backdrop-blur-md overflow-hidden hover:border-blue-500/50 hover:shadow-[0_0_50px_-12px_rgba(59,130,246,0.3)] transition-all duration-500"
             >
-              <motion.div variants={scaleOnHover} className="w-full h-full">
-                <div className="w-12 h-12 bg-accent-primary/10 text-accent-primary rounded-full flex items-center justify-center mb-8">
-                  <CheckCircle2 size={24} />
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              
+              <div className="relative z-10">
+                <div className="w-16 h-16 rounded-full bg-gradient-to-br from-white/10 to-transparent border border-white/20 backdrop-blur-xl flex items-center justify-center mb-8 shadow-[0_8px_32px_rgba(0,0,0,0.3)] group-hover:scale-110 transition-transform duration-500 group-hover:shadow-[0_0_30px_rgba(59,130,246,0.4)]">
+                   <div className="text-blue-400">
+                     <CheckCircle2 size={32} />
+                   </div>
                 </div>
-                <h3 className="text-2xl font-bold text-text-primary mb-4">{secret.title}</h3>
-                <p className="text-text-secondary leading-relaxed">{secret.desc}</p>
-              </motion.div>
+                <h3 className="text-2xl font-bold mb-4 group-hover:text-blue-200 transition-colors">
+                  {item.title}
+                </h3>
+                <p className="text-white/60 leading-relaxed group-hover:text-white/80 transition-colors">
+                  {item.desc}
+                </p>
+              </div>
             </motion.div>
           ))}
-        </motion.div>
+        </div>
       </div>
     </section>
   );
 };
 
 const GrowthStepsSection = () => {
-  const steps = [
-    {
-      step: "Step 1",
-      title: "유튜브의 채널 자체를 직접 기획합니다.",
-      desc: [
-        "11만, 3만, 1만 유튜브 채널을 직접 피드백하여 높은 성과 도출",
-        "자기계발, 뷰티, 패션, 요리, 유튜브 등 다양한 카테고리 직접 운영",
-        "최고의 퀄리티를 위한 시행착오를 현재에도 지속적으로 경험 중"
-      ]
-    },
-    {
-      step: "Step 2",
-      title: "유튜브 성장의 코어 영상 마다의 목적을 둡니다.",
-      desc: [
-        "유튜브 성공의 핵심은 ‘영상의 목적’ 설정",
-        "시청자에게 도움이 되는 콘텐츠가 구독으로 연결",
-        "영상의 목적을 기반으로 한 유니버랩 기획안으로 최적화된 방향 제시"
-      ]
-    },
-    {
-      step: "Step 3",
-      title: "논리적인 편집 프로세스.",
-      desc: [
-        "단순히 눈에 즐거운 편집이 아닌, 프레임마다 명확한 기획 의도 반영",
-        "컷 구성과 디자인 방향을 심리학적 요소 기반으로 판단",
-        "트렌디한 트랜지션과 맞춤형 디자인으로 완성도 높은 결과 제공"
-      ]
-    },
-    {
-      step: "Step 4",
-      title: "영상을 완성했다고, '띡' 하고 끝내지 않습니다.",
-      desc: [
-        "영상 완성 후 책임 없는 작업 종료가 대부분인 기존 편집 시스템",
-        "이를 보완하기 위해 '사후 관리 시스템' 도입",
-        "이전 영상의 문제를 복기하고 개선점을 연구하는 체계적 접근"
-      ]
-    },
-    {
-      step: "Step 5",
-      title: "쿼터제로 협업합니다.",
-      desc: [
-        "유튜브는 양보다 ‘영상 하나의 완성도’가 더욱 중요시",
-        "매출보다 사람을 남기는 것이 유니버랩 미디어 제 1원칙",
-        "기존 고객 품질 유지를 위해 월 제한된 수량만 제작 진행"
-      ]
-    }
-  ];
-
   return (
-    <section className="py-32 bg-bg-secondary border-b border-black/10 dark:border-white/10">
-      <div className="container mx-auto px-6">
-        <div className="mb-24">
-          <motion.span 
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-accent-primary font-bold tracking-widest uppercase block mb-4"
-          >
-            Growth Strategy
-          </motion.span>
-          <motion.h2 
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-4xl md:text-7xl font-black text-text-primary mb-8"
-          >
-            유튜브 성장만을<br />
-            추구합니다.
-          </motion.h2>
-        </div>
+    <section className="relative py-40 bg-zinc-950 text-white overflow-hidden border-t border-white/5">
+      <div className="container mx-auto px-6 relative z-10">
+         <motion.div 
+          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
+          className="mb-24 text-center"
+        >
+          <div className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm mb-6">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 font-bold tracking-widest uppercase text-sm">
+              Growth Strategy
+            </span>
+          </div>
+          <h2 className="text-4xl md:text-6xl font-black mb-6">
+            확실한 성장을 위한<br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">5단계 로드맵</span>
+          </h2>
+        </motion.div>
 
         <div className="space-y-8">
-          {steps.map((item, index) => (
+          {[
+            {
+              step: "Step 1",
+              title: "시장 진단 및 경쟁사 저격",
+              desc: [
+                "경쟁사의 성공/실패 요인 정밀 분석",
+                "블루오션 키워드 발굴 및 포지셔닝",
+                "타겟 오디언스 페르소나 정의"
+              ]
+            },
+            {
+              step: "Step 2",
+              title: "퍼널(Funnel) 설계",
+              desc: [
+                "노출(Impression) -> 유입(Click) -> 전환(Conversion) 구조 설계",
+                "이탈률을 최소화하는 후킹(Hooking) 요소 배치",
+                "고객 여정(Customer Journey)에 맞춘 콘텐츠 로드맵"
+              ]
+            },
+            {
+              step: "Step 3",
+              title: "크리에이티브 제작",
+              desc: [
+                "단순 영상미가 아닌 '소구점'을 타격하는 콘텐츠 제작",
+                "카피라이팅 심리학 적용",
+                "브랜드 아이덴티티를 강화하는 톤앤매너 구축"
+              ]
+            },
+            {
+              step: "Step 4",
+              title: "성과 분석 및 최적화 (PDCA)",
+              desc: [
+                "A/B 테스트를 통한 성과 검증",
+                "데이터 기반의 지속적인 콘텐츠 디벨롭",
+                "ROAS(광고 수익률) 극대화 전략 실행"
+              ]
+            },
+            {
+               step: "Step 5",
+               title: "스케일업 (Scale-Up)",
+               desc: [
+                 "검증된 위너(Winner) 콘텐츠의 매체 확장",
+                 "브랜드 팬덤 구축 및 커뮤니티화",
+                 "지속 가능한 자동화 마케팅 시스템 구축"
+               ]
+             }
+          ].map((item, index) => (
             <motion.div 
-              key={index} 
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeInUp}
-              whileHover={{ scale: 1.01, transition: { duration: 0.3 } }}
-              className="group bg-bg-primary p-10 md:p-14 rounded-3xl border border-black/10 dark:border-white/10 hover:border-accent-primary transition-colors duration-300"
+              key={index}
+              initial={{ opacity: 0, x: index % 2 === 0 ? -30 : 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.1 }}
+              className="group relative overflow-hidden rounded-3xl bg-white/5 border border-white/10 backdrop-blur-sm hover:border-purple-500/50 transition-all duration-500"
             >
-              <div className="flex flex-col md:flex-row gap-8 md:gap-16">
-                <div className="shrink-0">
-                  <span className="text-6xl font-black text-black/5 dark:text-white/5 group-hover:text-accent-primary/20 transition-colors">
-                    {item.step}
-                  </span>
+              <div className="absolute inset-0 bg-gradient-to-r from-purple-600/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center p-8 md:p-12 gap-8">
+                <div className="shrink-0 flex items-center justify-center w-24 h-24 rounded-full bg-gradient-to-br from-white/10 to-transparent border border-white/20 shadow-inner backdrop-blur-xl group-hover:scale-110 transition-transform duration-500 group-hover:shadow-[0_0_30px_rgba(168,85,247,0.4)]">
+                   <span className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-br from-purple-400 to-pink-400">{item.step}</span>
                 </div>
-                <div>
-                  <h3 className="text-2xl md:text-3xl font-bold text-text-primary mb-6">{item.title}</h3>
-                  <ul className="space-y-3">
+                <div className="flex-1">
+                  <h3 className="text-2xl md:text-3xl font-bold mb-4 group-hover:text-purple-300 transition-colors">{item.title}</h3>
+                  <ul className="space-y-2">
                     {item.desc.map((line, i) => (
-                      <li key={i} className="flex items-start gap-3 text-text-secondary text-lg">
-                        <span className="w-1.5 h-1.5 bg-accent-primary rounded-full mt-2.5 shrink-0" />
+                      <li key={i} className="flex items-start gap-3 text-white/60 text-lg group-hover:text-white/80 transition-colors">
+                        <span className="w-1.5 h-1.5 bg-purple-500 rounded-full mt-2.5 shrink-0 shadow-[0_0_8px_rgba(168,85,247,0.8)]" />
                         {line}
                       </li>
                     ))}
@@ -269,51 +261,80 @@ const GrowthStepsSection = () => {
 
 const SafetySection = () => {
   return (
-    <section className="py-32 bg-bg-primary border-b border-black/10 dark:border-white/10">
-      <div className="container mx-auto px-6">
-        <div className="mb-24 text-center">
-          <motion.h2 
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-4xl md:text-6xl font-black text-text-primary mb-6"
-          >
-            2가지 안심제도를 운영합니다.
-          </motion.h2>
-          <motion.p 
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-xl text-text-secondary"
-          >
-            돈을 지불하고 나면 불안해.. 의견이 잘 반영 안되던데...?
-          </motion.p>
-        </div>
+    <section className="relative py-40 bg-black text-white overflow-hidden">
+      {/* Ambient Background Light */}
+      <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[500px] h-[500px] bg-blue-600/20 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[500px] h-[500px] bg-purple-600/20 rounded-full blur-[120px] pointer-events-none" />
 
+      <div className="container mx-auto px-6 relative z-10">
         <motion.div 
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-2 gap-8"
+          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
+          className="mb-24 text-center"
         >
-          <motion.div variants={fadeInUp} whileHover={{ y: -10, transition: { duration: 0.3 } }} className="p-12 bg-bg-secondary rounded-3xl border border-black/10 dark:border-white/10">
-            <div className="w-16 h-16 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mb-8">
-              <ShieldCheck size={32} />
-            </div>
-            <h3 className="text-3xl font-bold text-text-primary mb-4">투명 프로세스 보증제</h3>
-            <p className="text-text-secondary text-lg leading-relaxed">
-              우리는 ‘자동화된 투명 프로세스’로 클라이언트의 “불안을 잠재우는 구조” 를 만듭니다.<br />
-              1 : 1 피드백 전용까지 시스템화를 구축하였습니다.
-            </p>
-          </motion.div>
-          <motion.div variants={fadeInUp} whileHover={{ y: -10, transition: { duration: 0.3 } }} className="p-12 bg-bg-secondary rounded-3xl border border-black/10 dark:border-white/10">
-            <div className="w-16 h-16 bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 rounded-2xl flex items-center justify-center mb-8">
-              <Clock size={32} />
-            </div>
-            <h3 className="text-3xl font-bold text-text-primary mb-4">시안 확정 후 집중제</h3>
-            <p className="text-text-secondary text-lg leading-relaxed">
-              유니버랩은 “집중 구간”을 명확히 합니다.<br />
-              이를 통해 무한 수정 루프를 방지하고 품질을 최고 수준으로 높입니다.
-            </p>
-          </motion.div>
+          <div className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm mb-6">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 font-bold tracking-widest uppercase text-sm">
+              Risk Free System
+            </span>
+          </div>
+          <h2 className="text-5xl md:text-7xl font-black mb-8 leading-tight">
+            불확실한 마케팅,<br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">확실한 안전장치</span>는 필수입니다.
+          </h2>
+          <p className="text-white/60 text-xl leading-relaxed max-w-2xl mx-auto">
+            "돈만 쓰고 효과가 없으면 어떡하지?"라는 걱정, 유니버랩이 지워드립니다.<br />
+            말로만 하는 약속이 아닌, <span className="text-white font-bold underline decoration-blue-500/50 underline-offset-4">계약서에 명시된 책임 조항</span>으로 증명합니다.
+          </p>
         </motion.div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+          {/* Card 1 */}
+          <motion.div 
+            variants={fadeInUp} 
+            whileHover={{ y: -10 }} 
+            className="group relative p-12 rounded-[2.5rem] bg-gradient-to-b from-white/10 to-white/5 border border-white/10 backdrop-blur-md overflow-hidden transition-all duration-500 hover:border-blue-500/50 hover:shadow-[0_0_50px_-12px_rgba(59,130,246,0.3)]"
+          >
+            <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            
+            <div className="relative z-10">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-white/10 to-transparent border border-white/20 backdrop-blur-xl flex items-center justify-center mb-8 shadow-[0_8px_32px_rgba(0,0,0,0.3)] group-hover:scale-110 transition-transform duration-500 group-hover:shadow-[0_0_30px_rgba(59,130,246,0.4)]">
+                <ShieldCheck size={48} className="text-blue-400 drop-shadow-[0_0_15px_rgba(96,165,250,0.6)]" />
+              </div>
+              <h3 className="text-3xl font-bold mb-4 flex items-center gap-3">
+                목표 미달성 시 
+                <span className="text-blue-400">무상 추가 집행</span>
+              </h3>
+              <p className="text-white/60 text-lg leading-relaxed">
+                자신이 없으면 시작하지도 않습니다. <br/>
+                사전에 협의된 KPI(조회수, 도달률, 전환 등)에 미치지 못한다면,
+                목표를 달성할 때까지 <span className="text-white font-bold">기간과 비용 상관없이 책임을 다해 추가 마케팅</span>을 진행합니다.
+              </p>
+            </div>
+          </motion.div>
+          
+          {/* Card 2 */}
+          <motion.div 
+            variants={fadeInUp} 
+            whileHover={{ y: -10 }} 
+            className="group relative p-12 rounded-[2.5rem] bg-gradient-to-b from-white/10 to-white/5 border border-white/10 backdrop-blur-md overflow-hidden transition-all duration-500 hover:border-purple-500/50 hover:shadow-[0_0_50px_-12px_rgba(168,85,247,0.3)]"
+          >
+            <div className="absolute inset-0 bg-gradient-to-br from-purple-600/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            
+            <div className="relative z-10">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-white/10 to-transparent border border-white/20 backdrop-blur-xl flex items-center justify-center mb-8 shadow-[0_8px_32px_rgba(0,0,0,0.3)] group-hover:scale-110 transition-transform duration-500 group-hover:shadow-[0_0_30px_rgba(168,85,247,0.4)]">
+                <Users size={48} className="text-purple-400 drop-shadow-[0_0_15px_rgba(192,132,252,0.6)]" />
+              </div>
+              <h3 className="text-3xl font-bold mb-4 flex items-center gap-3">
+                소통의 부재 없는 
+                <span className="text-purple-400">'진짜' 전담팀</span>
+              </h3>
+              <p className="text-white/60 text-lg leading-relaxed">
+                공장형 대행사의 기계적인 답변에 지치셨나요? <br/>
+                유니버랩은 단순 CS 직원이 아닌, 프로젝트 성격을 가장 잘 이해하는
+                <span className="text-white font-bold"> 전담 PM과 디렉터가 배정</span>되어 긴급 이슈에도 즉각 대응하며 매일 성과를 공유합니다.
+              </p>
+            </div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
@@ -321,55 +342,62 @@ const SafetySection = () => {
 
 const ProcessSection = () => {
   const steps = [
-    { step: "01", title: "상담", desc: "조회수의 비결이 담긴 전문 상담을 진행합니다." },
-    { step: "02", title: "전문 기획안 제작", desc: "구매자 맞춤 전문 기획안을 제공합니다." },
-    { step: "03", title: "일정 조율", desc: "초안 영상 작업 일정을 조율합니다." },
-    { step: "04", title: "촬영 진행", desc: "촬영을 원하시는 분에 한해 촬영을 진행합니다." },
-    { step: "05", title: "디자인 착수 및 편집", desc: "자사 내에서 디자인, 편집 작업을 진행합니다." },
-    { step: "06", title: "피드백 및 수정작업", desc: "검수 작업 및 수정작업을 진행합니다." },
-    { step: "07", title: "완성", desc: "최종본을 전달하고 업로드를 진행합니다." }
+    { step: "01", title: "마케팅 문의 및 진단", desc: "현재 브랜드 상황과 마케팅 목표를 정밀 진단합니다." },
+    { step: "02", title: "전략 제안 (Proposal)", desc: "경쟁사 분석을 기반으로 최적의 마케팅 전략을 수립하여 제안합니다." },
+    { step: "03", title: "계약 및 킥오프", desc: "전담팀을 배정하고 구체적인 실행 로드맵을 확정합니다." },
+    { step: "04", title: "콘텐츠 기획/제작", desc: "소구점이 명확한 고퀄리티 크리에이티브를 제작합니다." },
+    { step: "05", title: "캠페인 실행 (On-Air)", desc: "타겟 오디언스에게 최적화된 채널로 콘텐츠를 배포합니다." },
+    { step: "06", title: "성과 분석 (Analytics)", desc: "데이터 트래킹을 통해 성과를 분석하고 리포트를 제공합니다." },
+    { step: "07", title: "인사이트 도출 및 최적화", desc: "분석 결과를 토대로 다음 캠페인의 효율을 극대화합니다." }
   ];
 
   return (
-    <section className="py-32 bg-bg-secondary border-b border-black/10 dark:border-white/10">
-      <div className="container mx-auto px-6">
-        <div className="mb-20">
-          <motion.span 
+    <section className="relative py-40 bg-black text-white overflow-hidden border-t border-white/5">
+       {/* Ambient Light */}
+       <div className="absolute bottom-0 right-0 w-[600px] h-[600px] bg-emerald-600/10 rounded-full blur-[120px] pointer-events-none" />
+
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="mb-24">
+          <motion.div 
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-accent-primary font-bold tracking-widest uppercase block mb-4"
+             className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm mb-6"
           >
-            Workflow
-          </motion.span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400 font-bold tracking-widest uppercase text-sm">
+              Workflow
+            </span>
+          </motion.div>
           <motion.h2 
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-4xl md:text-6xl font-black text-text-primary"
+            className="text-4xl md:text-6xl font-black"
           >
-            작업 프로세스
+            성공을 만드는<br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-teal-500">7단계 프로세스</span>
           </motion.h2>
         </div>
         
-        <div className="border-t-2 border-black dark:border-white">
+        <div className="relative border-l-2 border-white/10 ml-6 md:ml-0 md:border-l-0 md:border-t-2 md:grid md:grid-cols-4 lg:grid-cols-7">
           {steps.map((item, index) => (
             <motion.div 
               key={index} 
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1, duration: 0.6 }}
-              className="group border-b border-black/10 dark:border-white/10 hover:bg-bg-primary transition-all duration-500"
+              transition={{ delay: index * 0.1 }}
+              className="relative pl-12 md:pl-0 md:pt-12 pb-12 md:pb-0 group"
             >
-              <div className="py-12 flex flex-col md:flex-row md:items-center gap-8 md:gap-24 px-4 md:px-8">
-                <div className="text-6xl md:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-br from-black/20 to-black/0 dark:from-white/20 dark:to-white/0 group-hover:from-accent-primary group-hover:to-accent-primary/50 transition-all duration-500 w-32 shrink-0 leading-none">
+              {/* Dot for timeline */}
+              <div className="absolute left-[-9px] top-0 md:left-0 md:top-[-9px] w-[16px] h-[16px] rounded-full bg-zinc-800 border-4 border-black group-hover:bg-emerald-500 transition-colors duration-300 z-10 shadow-[0_0_10px_rgba(16,185,129,0.5)]" />
+              
+              <div className="pr-6 md:pr-4">
+                 <div className="text-4xl font-black text-white/10 mb-4 group-hover:text-emerald-500/50 transition-colors duration-300">
                   {item.step}
                 </div>
-                <div className="flex-1 relative z-10">
-                  <h3 className="text-2xl md:text-4xl font-black text-text-primary mb-4 group-hover:text-accent-primary transition-colors duration-300">
-                    {item.title}
-                  </h3>
-                  <p className="text-lg text-text-secondary leading-relaxed font-medium group-hover:text-text-primary transition-colors duration-300">
-                    {item.desc}
-                  </p>
-                </div>
+                <h3 className="text-xl font-bold mb-3 group-hover:text-emerald-400 transition-colors duration-300">
+                  {item.title}
+                </h3>
+                <p className="text-white/50 text-sm leading-relaxed group-hover:text-white/80 transition-colors duration-300">
+                  {item.desc}
+                </p>
               </div>
             </motion.div>
           ))}
@@ -380,54 +408,58 @@ const ProcessSection = () => {
 };
 
 const PricingSection = () => {
-  const videoPackages = [
-    { title: "고급 모션 영상편집 300", staff: "에디터 1인 / 전문 기획 1인 / 분석가 1인", period: "14일 이내", features: ["심리학 기반 기획안", "고도화 된 영상 편집 프로세스", "단순 컷편집", "BGM 삽입", "말자막", "디자인 강조자막", "색채학 기반 영상 효과", "고급 모션그래픽 디자인", "타이포그래피"] },
-    { title: "전문 영상편집 77", staff: "에디터 1인 / 전문 기획 1인 / 분석가 1인", period: "14일 이내", features: ["심리학 기반 기획안", "고도화 된 영상 편집 프로세스", "단순 컷편집", "BGM 삽입", "말자막", "디자인 강조자막", "색채학 기반 영상 효과", "간단 모션그래픽 디자인"] },
-    { title: "전문 영상편집 50", staff: "에디터 1인 / 전문 기획 1인 / 디자이너 1인", period: "10일 이내", features: ["심리학 기반 기획안", "고도화 된 영상 편집 프로세스", "단순 컷편집", "BGM 삽입", "말자막", "디자인 강조자막", "색채학 기반 영상 효과"] },
+  const marketingPackages = [
+    { title: "유튜브 채널 운영 대행 (Full Care)", staff: "총괄 PD / 기획자 / 촬영 / 편집 / 디자인", period: "월 단위 계약", features: ["채널 브랜딩 및 방향성 기획", "콘텐츠 정기 업로드 및 채널 관리", "전문 촬영팀 및 스튜디오 지원", "알고리즘 최적화(SEO) 및 성과 분석", "커뮤니티/댓글 소통 관리"] },
+    { title: "프리미엄 기획/컨설팅 (Planning)", staff: "시니어 기획자 / 데이터 분석가", period: "프로젝트 단위", features: ["경쟁사 심층 분석 및 벤치마킹", "타겟 오디언스 분석 및 페르소나 설정", "조회수 보장형 기획안 및 스크립트", "썸네일/제목 A/B 테스트 전략", "월간 성과 리포트 및 인사이트 제공"] },
+    { title: "고퀄리티 영상 제작 (Production)", staff: "전문 촬영팀 / 편집 / 모션그래픽", period: "건당 제작", features: ["시네마틱/예능형 등 모든 장르 소화", "몰입도를 높이는 전문 편집 기술", "상업용 라이선스 음원/자막/폰트 사용", "기업 홍보/제품 리뷰/스케치 영상 등", "수정 및 피드백 반영 시스템"] },
   ];
 
-  const shortformPackages = [
-    { title: "브랜디드 숏폼 500", staff: "촬영감독 3인 / 에디터 2인 / 전문 기획 3인 / 전문 분석 1인", period: "한 달 이내", features: ["고급 시네마틱 영상촬영", "기업 전문 샷리스트 제작", "전담 숏폼 브랜딩 디자인", "고급 컷편집", "모션그래픽", "부가 촬영 서비스"] },
-    { title: "브랜디드 숏폼 300", staff: "촬영감독 1인 / 에디터 2인 / 전문 기획 1인 / 분석가 1인", period: "한 달 이내", features: ["고급 시네마틱 영상촬영", "샷리스트 제공", "단순 컷편집", "중급 모션그래픽"] },
-    { title: "전문 숏폼 200", staff: "에디터 2인 / 전문 기획 1인 / 분석가 1인", period: "14일 이내", features: ["고급 컷편집", "모션그래픽", "부가 촬영 서비스"] },
-    { title: "전문 숏폼 100", staff: "에디터 2인 / 전문 기획 1인 / 분석가 1인", period: "14일 이내", features: ["고급 컷편집", "중급 모션그래픽"] },
-    { title: "전문 숏폼 50", staff: "에디터 1인 / 전문 기획 1인 / 분석가 1인", period: "10일 이내", features: ["단순 컷편집", "간단 모션그래픽 디자인"] },
-    { title: "전문 숏폼 30", staff: "에디터 1인 / 전문 기획 1인", period: "7일 이내", features: ["단순 컷편집", "BGM/자막/효과음"] },
+  const viralPackages = [
+    { title: "숏폼 바이럴 마케팅 (Short-form)", staff: "기획 / 촬영 / 편집 / 바이럴 마케터", period: "월 8~12편 (협의)", features: ["릴스/틱톡/쇼츠 트렌드 분석 기반 제작", "후킹 요소 및 전환 유도 장치 설계", "인플루언서 섭외 및 콜라보레이션", "알고리즘 타겟팅 배포 및 확산 유도", "도달/조회수/전환 성과 분석"] },
+    { title: "인스타그램 브랜딩 (Instagram)", staff: "브랜드 마케터 / 전문 디자이너", period: "월 관리", features: ["브랜드 톤앤매너 정립 및 피드 디자인", "카드뉴스/릴스 등 다양한 포맷 제작", "스토리/하이라이트 관리 및 고객 소통", "프로필 최적화 및 해시태그 전략", "잠재 고객 유입 및 팔로워 증대"] },
+    { title: "퍼포먼스 광고 집행 (Ads)", staff: "퍼포먼스 마케터 / 소재 디자이너", period: "캠페인 단위", features: ["타겟 오디언스 설정 및 미디어 믹스", "고효율 광고 소재(영상/이미지) 제작", "메타/유튜브/구글/네이버 광고 집행", "실시간 성과 모니터링 및 예산 최적화", "ROAS 극대화 및 리타겟팅 전략"] },
   ];
 
   return (
-    <section className="py-32 bg-bg-primary border-b border-black/10 dark:border-white/10">
+    <section className="py-32 bg-bg-primary border-b border-border-primary">
       <div className="container mx-auto px-6">
-        <div className="mb-24">
+        <div className="mb-24 text-center">
           <motion.span 
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-accent-primary font-bold tracking-widest uppercase block mb-4"
+            className="inline-block px-4 py-1.5 rounded-full border border-accent-primary/30 bg-accent-primary/5 text-accent-primary font-bold tracking-widest uppercase text-sm mb-6"
           >
-            Pricing
+            Premium Solutions
           </motion.span>
           <motion.h2 
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
             className="text-4xl md:text-7xl font-black text-text-primary mb-8"
           >
-            프리미엄 올인원 패키지
+            마케팅 올인원 솔루션
           </motion.h2>
           <motion.p 
             initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-            className="text-xl text-text-secondary"
+            className="text-xl text-text-secondary max-w-2xl mx-auto"
           >
-            명이 보고있어요! (매월 20건 한정)
+            "단순 대행이 아닙니다."<br/>
+            비즈니스 성장의 파트너로서, <span className="text-accent-primary font-bold">확실한 성과</span>를 약속합니다.
           </motion.p>
         </div>
 
-        <div className="space-y-20">
-          {/* Video Editing */}
+        <div className="space-y-32">
+          {/* Main Marketing */}
           <div>
-            <motion.h3 
-              initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-              className="text-3xl font-bold text-text-primary mb-8 border-l-4 border-accent-primary pl-4"
+            <motion.div 
+               initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
+               className="flex items-center gap-4 mb-12"
             >
-              영상 편집 패키지
-            </motion.h3>
+              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/20">
+                <MonitorPlay className="text-white" size={24} />
+              </div>
+              <h3 className="text-3xl font-bold text-text-primary">
+                유튜브 & 콘텐츠 마케팅
+              </h3>
+            </motion.div>
+            
             <motion.div 
               variants={staggerContainer}
               initial="hidden"
@@ -435,39 +467,65 @@ const PricingSection = () => {
               viewport={{ once: true }}
               className="grid grid-cols-1 md:grid-cols-3 gap-8"
             >
-              {videoPackages.map((pkg, i) => (
+              {marketingPackages.map((pkg, i) => (
                 <motion.div 
                   key={i} 
                   variants={fadeInUp}
                   whileHover={{ y: -10, transition: { duration: 0.3 } }}
-                  className="bg-bg-secondary p-8 rounded-3xl border border-black/10 dark:border-white/10 hover:border-accent-primary transition-colors"
+                  className="group relative flex flex-col h-full bg-white/5 backdrop-blur-xl p-8 rounded-[2.5rem] border border-white/10 hover:border-blue-500/50 hover:shadow-[0_0_40px_-10px_rgba(59,130,246,0.2)] transition-all duration-500"
                 >
-                  <h4 className="text-2xl font-bold text-text-primary mb-4">{pkg.title}</h4>
-                  <div className="text-sm text-text-secondary mb-6 space-y-1">
-                    <p>참여 인원: {pkg.staff}</p>
-                    <p>제작 기간: {pkg.period}</p>
+                  <div className="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent rounded-[2.5rem] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+                  
+                  <div className="relative z-10 flex-1">
+                    <h4 className="text-2xl font-bold text-text-primary mb-6 leading-tight min-h-[64px] flex items-center">
+                      {pkg.title}
+                    </h4>
+                    
+                    <div className="flex flex-wrap gap-2 mb-8">
+                       <span className="px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-bold border border-blue-500/20">
+                         {pkg.period}
+                       </span>
+                       <span className="px-3 py-1 rounded-full bg-white/5 text-text-secondary text-xs border border-white/10">
+                         {pkg.staff}
+                       </span>
+                    </div>
+
+                    <ul className="space-y-4 mb-10">
+                      {pkg.features.map((feat, j) => (
+                        <li key={j} className="flex items-start gap-3 text-text-secondary text-sm leading-relaxed group-hover:text-text-primary transition-colors">
+                          <div className="shrink-0 w-5 h-5 rounded-full bg-blue-500/20 flex items-center justify-center mt-0.5">
+                            <CheckCircle2 size={12} className="text-blue-400" />
+                          </div>
+                          {feat}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-                  <ul className="space-y-2">
-                    {pkg.features.map((feat, j) => (
-                      <li key={j} className="flex items-center gap-2 text-text-secondary text-sm">
-                        <CheckCircle2 size={16} className="text-accent-primary" />
-                        {feat}
-                      </li>
-                    ))}
-                  </ul>
+
+                  <div className="relative z-10 mt-auto">
+                    <Link to="/contact" className="block w-full py-4 rounded-xl bg-white/5 border border-white/10 text-center font-bold text-text-primary hover:bg-blue-600 hover:border-blue-500 hover:text-white transition-all duration-300">
+                      상담 신청하기
+                    </Link>
+                  </div>
                 </motion.div>
               ))}
             </motion.div>
           </div>
 
-          {/* Shortform */}
+          {/* Viral Marketing */}
           <div>
-            <motion.h3 
-              initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
-              className="text-3xl font-bold text-text-primary mb-8 border-l-4 border-accent-primary pl-4"
+            <motion.div 
+               initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}
+               className="flex items-center gap-4 mb-12"
             >
-              숏폼 패키지
-            </motion.h3>
+              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center shadow-lg shadow-purple-500/20">
+                <Smartphone className="text-white" size={24} />
+              </div>
+              <h3 className="text-3xl font-bold text-text-primary">
+                숏폼 & 바이럴 마케팅
+              </h3>
+            </motion.div>
+
             <motion.div 
               variants={staggerContainer}
               initial="hidden"
@@ -475,26 +533,46 @@ const PricingSection = () => {
               viewport={{ once: true }}
               className="grid grid-cols-1 md:grid-cols-3 gap-8"
             >
-              {shortformPackages.map((pkg, i) => (
+              {viralPackages.map((pkg, i) => (
                 <motion.div 
                   key={i} 
                   variants={fadeInUp}
                   whileHover={{ y: -10, transition: { duration: 0.3 } }}
-                  className="bg-bg-secondary p-8 rounded-3xl border border-black/10 dark:border-white/10 hover:border-accent-primary transition-colors"
+                  className="group relative flex flex-col h-full bg-white/5 backdrop-blur-xl p-8 rounded-[2.5rem] border border-white/10 hover:border-purple-500/50 hover:shadow-[0_0_40px_-10px_rgba(168,85,247,0.2)] transition-all duration-500"
                 >
-                  <h4 className="text-2xl font-bold text-text-primary mb-4">{pkg.title}</h4>
-                  <div className="text-sm text-text-secondary mb-6 space-y-1">
-                    <p>참여 인원: {pkg.staff}</p>
-                    <p>제작 기간: {pkg.period}</p>
+                   <div className="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent rounded-[2.5rem] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+
+                  <div className="relative z-10 flex-1">
+                    <h4 className="text-2xl font-bold text-text-primary mb-6 leading-tight min-h-[64px] flex items-center">
+                      {pkg.title}
+                    </h4>
+                    
+                     <div className="flex flex-wrap gap-2 mb-8">
+                       <span className="px-3 py-1 rounded-full bg-purple-500/10 text-purple-400 text-xs font-bold border border-purple-500/20">
+                         {pkg.period}
+                       </span>
+                       <span className="px-3 py-1 rounded-full bg-white/5 text-text-secondary text-xs border border-white/10">
+                         {pkg.staff}
+                       </span>
+                    </div>
+
+                    <ul className="space-y-4 mb-10">
+                      {pkg.features.map((feat, j) => (
+                        <li key={j} className="flex items-start gap-3 text-text-secondary text-sm leading-relaxed group-hover:text-text-primary transition-colors">
+                           <div className="shrink-0 w-5 h-5 rounded-full bg-purple-500/20 flex items-center justify-center mt-0.5">
+                            <CheckCircle2 size={12} className="text-purple-400" />
+                          </div>
+                          {feat}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-                  <ul className="space-y-2">
-                    {pkg.features.map((feat, j) => (
-                      <li key={j} className="flex items-center gap-2 text-text-secondary text-sm">
-                        <CheckCircle2 size={16} className="text-accent-primary" />
-                        {feat}
-                      </li>
-                    ))}
-                  </ul>
+
+                  <div className="relative z-10 mt-auto">
+                    <Link to="/contact" className="block w-full py-4 rounded-xl bg-white/5 border border-white/10 text-center font-bold text-text-primary hover:bg-purple-600 hover:border-purple-500 hover:text-white transition-all duration-300">
+                      상담 신청하기
+                    </Link>
+                  </div>
                 </motion.div>
               ))}
             </motion.div>
@@ -508,14 +586,14 @@ const PricingSection = () => {
 const FAQSection = () => {
   const [openIndex, setOpenIndex] = useState(null);
   const faqs = [
-    { q: "영상이 마음에 들지 않으면 어떡하나요?", a: "걱정하지 마세요! 작업이 진행된 3달간 아무런 유튜브 성과가 없을 시 100% 환불을 보장합니다." },
-    { q: "작업절차를 알고 싶어요", a: "유니버랩 미디어는 총 8개의 작업 절차가 있습니다.\n1. 전문 설문지 작성\n2. 상담\n3. 전문 기획안 제작\n4. 일정 조율\n5. 촬영 진행\n6. 디자인 착수 및 편집 진행\n7. 피드백 및 수정 작업\n8. 완성" },
-    { q: "기한은 얼마나 걸리나요?", a: "원하시는 서비스에 따라 기간은 다르게 책정됩니다. 편집 영업일 기준 평균 7-10일 소요. 촬영 포함 영업일 기준 평균 20일 소요.\n상위에 기재되어 있는 기한은 평균적인 수치입니다.\n고객사의 피드백 속도에 따라 더 당겨지거나, 늘어날 수 있는 점 참고 부탁드립니다" },
-    { q: "저작권은 어떻게 관리하시나요?", a: "영상의 경우 엄중한 저작권 관리가 필수입니다.\n이에 유니버랩 미디어는 300여종의 유료 폰트와 3800건이 넘는 이미지, 영상, 음원 등도 직접 계약하여 사용합니다.\n700건 이상의 프로젝트 중 저작권 문제 발생은 0건입니다." },
-    { q: "서비스 종류랑 범위는 어떻게 되나요?", a: "저희는 고객님이 원하는 깊이에 따라 크게 세 가지로 나눠서 도와드입니다.\n- 종합 운영 대행 (올인원/프리미엄 패키지): 이건 채널 기획부터 촬영, 편집, 그리고 채널 운영 전략까지 싹 다 맡기시는 서비스입니다.\n- 전문 숏폼 영상 제작: 요즘 대세인 틱톡, 인스타그램 릴스, 유튜브 쇼츠 같은 짧은 영상만 전문적으로 제작합니다.\n- 영상 편집 대행: 영상은 이미 찍어뒀는데, 편집이랑 디자인만 전문적으로 맡기고 싶을 때 선택하시면 되십니다." },
-    { q: "채널 성장이나 성과를 보장해 주시나요?", a: "솔직하게 말씀드리면, 유튜브 알고리즘은 변수가 많고 고객사별 성향이 다르기 때문에 ‘구독자 몇 명 달성!’이라고 수치로 보장해 드리긴 어렵습니다.\n하지만 저희의 강점은 ‘성과를 만드는 전략’에 있습니다. 단순히 예쁜 영상이 아니라, ‘시청자가 원하는 영상’과 ‘유튜브가 원하는 영상’이라는 두 가지 핵심에 집중해서 기획합니다. 이에 성장할 수밖에 없는 구조를 만들어 드리는 데 초점을 맞추고 있습니다.\n그리고 이렇게 기획 된 채널은 평균적으로 6개월 안에 큰 효과를 보십니다." },
-    { q: "영상 수정은 몇 번까지 가능하고, 추가 비용은 없나요?", a: "저희 프로세스에 피드백 및 수정 작업은 기본으로 들어가 있습니다.일반적으로 계약하실 때 수정 횟수(1~2회 정도)를 정하고 진행하며, 이 횟수 내에서는 추가 비용이 발생하지 않습니다.다만, 이미 편집이 거의 끝났는데 ‘처음 기획했던 내용과 완전히 다르게 바꿔주세요’ 같은 대대적인 수정을 요청하시면, 추가 비용이 발생할 수 있으니 참고바랍니다." },
-    { q: "돈되는 유튜브, 그 비결을 알고 싶으신가요?", a: "상세하고 정확하게 문의 폼을 작성해주셔야 정확한 상담이 가능합니다.\n문의 및 작업량이 많아 순차적으로 답변을 진행하고 있습니다.\n레퍼런스 채널들을 미리 준비해주세요.\n유니버랩 미디어의 모든 연구 성과, 이제는 당신이 주인공이 될 차례입니다." }
+    { q: "마케팅 성과가 나오지 않으면 어떡하나요?", a: "저희는 데이터 기반으로 움직입니다. 사전 협의된 KPI(노출, 유입, 전환 등)를 달성하지 못할 경우, 목표 달성 시까지 추가 과금 없이 보강 마케팅을 진행하거나 원인을 분석하여 새로운 전략을 제안합니다. 단순 제작 납품이 아닌, 파트너로서 책임을 다합니다." },
+    { q: "작업 절차는 어떻게 되나요?", a: "총 6단계의 체계적인 프로세스로 진행됩니다.\n1. [문의/진단]\n2. [전략 제안 및 견적]\n3. [계약 및 킥오프]\n4. [콘텐츠 기획/제작]\n5. [캠페인 집행 (On-Air)]\n6. [성과 분석 리포트 및 최적화]" },
+    { q: "계약 기간과 소요 시간은 어떻게 되나요?", a: "단건 프로젝트의 경우 기획부터 제작까지 약 2~3주가 소요되며, 월 단위 마케팅 대행은 최소 3개월 계약을 권장합니다. 초기 1개월은 브랜드 분석 및 테스트 기간, 2~3개월 차부터 본격적인 성과가 발생하기 때문입니다." },
+    { q: "광고 집행 중 수정이나 소재 교체는 가능한가요?", a: "네, 가능합니다. 퍼포먼스 마케팅의 핵심은 '테스트 앤 최적화'입니다. 캠페인 라이브 후 데이터를 모니터링하며, 효율이 저조한 소재는 빠르게 교체하고 타겟팅을 수정하여 ROAS(광고 수익률)를 극대화합니다." },
+    { q: "어떤 마케팅 서비스가 있나요?", a: "크게 세 가지입니다.\n- 유튜브/브랜딩 채널 육성 (기획+제작+운영)\n- 숏폼/바이럴 마케팅 (릴스, 틱톡 챌린지 및 인플루언서 협업)\n- 퍼포먼스 마케팅 (광고 소재 제작 및 매체 집행, 성과 최적화)\n고객사의 상황에 맞춰 맞춤형 플랜을 제안드립니다." },
+    { q: "특정 조회수나 구독자를 보장하나요?", a: "\"무조건 10만 보장\" 같은 허위 약속은 하지 않습니다. 하지만 철저한 시장 분석과 타겟팅을 통해 '유효 고객'을 모으는 데 집중합니다. 지금까지 진행한 프로젝트 평균 데이터를 바탕으로 예상 도달 범위와 전환 성과를 시뮬레이션하여 공유드립니다." },
+    { q: "저작권 문제는 없나요?", a: "유니버랩에서 제작하는 모든 콘텐츠(이미지, 폰트, 음원)는 상업적 이용이 가능한 라이선스를 확보하여 제작됩니다. 추후 광고 집행이나 2차 활용에 법적 문제가 전혀 발생하지 않도록 철저히 관리합니다." },
+    { q: "비용은 어느 정도인가요?", a: "마케팅 예산과 목표 범위에 따라 다릅니다. 예산에 맞춰 가장 효율적인 미디어 믹스와 제작 편수를 제안드리니, 문의 폼을 작성해 주시면 상세 견적서를 전달드리겠습니다." }
   ];
 
   return (
@@ -536,7 +614,7 @@ const FAQSection = () => {
           </motion.h2>
         </div>
         
-        <div className="border-t border-black/10 dark:border-white/10">
+        <div className="border-t border-border-primary">
           {faqs.map((item, index) => (
             <motion.div 
               key={index} 
@@ -544,7 +622,7 @@ const FAQSection = () => {
               whileInView="visible"
               viewport={{ once: true }}
               variants={fadeInUp}
-              className="border-b border-black/10 dark:border-white/10 last:border-none"
+              className="border-b border-border-primary last:border-none"
             >
               <button 
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
@@ -553,7 +631,7 @@ const FAQSection = () => {
                 <span className="text-xl font-bold text-text-primary group-hover:text-accent-primary transition-colors">
                   {item.q}
                 </span>
-                <span className={`p-2 rounded-full border border-black/10 dark:border-white/10 transition-colors ${openIndex === index ? 'bg-accent-primary text-white border-accent-primary' : 'group-hover:bg-black/5 dark:group-hover:bg-white/5'}`}>
+                <span className={`p-2 rounded-full border border-border-primary transition-colors ${openIndex === index ? 'bg-accent-primary text-white border-accent-primary' : 'group-hover:bg-black/5 dark:group-hover:bg-white/5 text-text-primary'}`}>
                   {openIndex === index ? <Minus size={20} /> : <Plus size={20} />}
                 </span>
               </button>

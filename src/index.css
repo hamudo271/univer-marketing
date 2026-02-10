@@ -30,7 +30,7 @@
   --bg-secondary: #111111; /* Dark gray for secondary backgrounds */
   --text-primary: #ffffff;
   --text-secondary: #888888;
-  --border-primary: #222222;
+  --border-primary: rgba(255, 255, 255, 0.15);
   --accent-primary: #3b82f6; /* Blue-500 */
 }
 
