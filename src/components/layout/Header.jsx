@@ -45,7 +45,7 @@ const Header = () => {
           className="text-2xl font-bold text-text-primary tracking-widest z-50 transition-colors"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
-          UNIVERLAB
+          DCDCOMPANY
         </Link>
 
         {/* Desktop Navigation */}

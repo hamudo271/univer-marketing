@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 mb-16">
           <div>
-            <h2 className="text-3xl font-bold text-text-primary mb-4 tracking-tight">UNIVERLAB</h2>
+            <h2 className="text-3xl font-bold text-text-primary mb-4 tracking-tight">DCDCOMPANY</h2>
             <p className="text-sm max-w-md leading-relaxed">
               We create impactful media that drives growth.<br />
               Your partner in digital transformation.
@@ -31,17 +31,17 @@ const Footer = () => {
           <div className="space-y-2">
             <strong className="text-text-primary block uppercase tracking-wider mb-2">Contact</strong>
             <p>Tel: 010-2339-9321</p>
-            <p>E-mail: contact@univerlabmedia.co.kr</p>
+            <p>E-mail: contact@dcdcompanymedia.co.kr</p>
           </div>
           <div className="space-y-2">
             <strong className="text-text-primary block uppercase tracking-wider mb-2">Info</strong>
-            <p>상호명: 유니버랩미디어 | 대표: 곽 현 수</p>
+            <p>상호명: DCDcompany미디어 | 대표: 곽 현 수</p>
             <p>사업자 등록 번호: 659-03-03533</p>
           </div>
         </div>
 
         <div className="mt-12 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-text-secondary">
-          <p>Copyright ⓒ 2024 UNIVERLAB MEDIA. All Rights Reserved.</p>
+          <p>Copyright ⓒ 2024 DCDCOMPANY MEDIA. All Rights Reserved.</p>
           <div className="flex gap-6">
             <Link to="/policy" className="hover:text-white transition-colors">Terms of Use</Link>
             <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>

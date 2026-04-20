@@ -42,7 +42,7 @@ const ServiceHero = () => {
           <TextReveal delay={0.2}>
             <p className="text-xl md:text-2xl text-white/60 max-w-2xl mx-auto leading-relaxed font-medium">
               브랜디드 콘텐츠, 바이럴, 퍼포먼스 마케팅을 하나로.<br />
-              유니버랩은 단순 대행을 넘어 브랜드의 성장을 함께 만듭니다.
+              DCDcompany은 단순 대행을 넘어 브랜드의 성장을 함께 만듭니다.
             </p>
           </TextReveal>
         </div>
@@ -109,7 +109,7 @@ const PrinciplesSection = () => {
             </span>
           </div>
           <h2 className="text-4xl md:text-6xl font-black mb-6">성공을 부르는 4가지 원칙</h2>
-          <p className="text-xl text-white/60">유니버랩은 이 4가지 원칙을 지키며 비즈니스를 성장시킵니다.</p>
+          <p className="text-xl text-white/60">DCDcompany은 이 4가지 원칙을 지키며 비즈니스를 성장시킵니다.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16">

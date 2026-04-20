@@ -45,7 +45,7 @@ const Portfolio = () => {
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">마케팅 사례</span>
             </h1>
             <p className="text-xl md:text-2xl text-white/60 leading-relaxed font-medium max-w-3xl">
-              수치로 증명된 유니버랩의 다양한 마케팅 성공 사례를 확인하세요.
+              수치로 증명된 DCDcompany의 다양한 마케팅 성공 사례를 확인하세요.
             </p>
           </motion.div>
         </div>

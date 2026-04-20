@@ -62,7 +62,7 @@ const HeroSection = () => {
           className="text-xl md:text-2xl text-text-secondary max-w-3xl mx-auto leading-relaxed font-medium mb-12"
         >
           단순 제작을 넘어, 기획부터 마케팅 성과까지 책임지는<br className="hidden md:block" />
-          유니버랩만의 올인원 솔루션을 경험하세요.
+          DCDcompany만의 올인원 솔루션을 경험하세요.
         </motion.p>
         
         <motion.div
@@ -281,7 +281,7 @@ const SafetySection = () => {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">확실한 안전장치</span>는 필수입니다.
           </h2>
           <p className="text-white/60 text-xl leading-relaxed max-w-2xl mx-auto">
-            "돈만 쓰고 효과가 없으면 어떡하지?"라는 걱정, 유니버랩이 지워드립니다.<br />
+            "돈만 쓰고 효과가 없으면 어떡하지?"라는 걱정, DCDcompany이 지워드립니다.<br />
             말로만 하는 약속이 아닌, <span className="text-white font-bold underline decoration-blue-500/50 underline-offset-4">계약서에 명시된 책임 조항</span>으로 증명합니다.
           </p>
         </motion.div>
@@ -329,7 +329,7 @@ const SafetySection = () => {
               </h3>
               <p className="text-white/60 text-lg leading-relaxed">
                 공장형 대행사의 기계적인 답변에 지치셨나요? <br/>
-                유니버랩은 단순 CS 직원이 아닌, 프로젝트 성격을 가장 잘 이해하는
+                DCDcompany은 단순 CS 직원이 아닌, 프로젝트 성격을 가장 잘 이해하는
                 <span className="text-white font-bold"> 전담 PM과 디렉터가 배정</span>되어 긴급 이슈에도 즉각 대응하며 매일 성과를 공유합니다.
               </p>
             </div>
@@ -592,7 +592,7 @@ const FAQSection = () => {
     { q: "광고 집행 중 수정이나 소재 교체는 가능한가요?", a: "네, 가능합니다. 퍼포먼스 마케팅의 핵심은 '테스트 앤 최적화'입니다. 캠페인 라이브 후 데이터를 모니터링하며, 효율이 저조한 소재는 빠르게 교체하고 타겟팅을 수정하여 ROAS(광고 수익률)를 극대화합니다." },
     { q: "어떤 마케팅 서비스가 있나요?", a: "크게 세 가지입니다.\n- 유튜브/브랜딩 채널 육성 (기획+제작+운영)\n- 숏폼/바이럴 마케팅 (릴스, 틱톡 챌린지 및 인플루언서 협업)\n- 퍼포먼스 마케팅 (광고 소재 제작 및 매체 집행, 성과 최적화)\n고객사의 상황에 맞춰 맞춤형 플랜을 제안드립니다." },
     { q: "특정 조회수나 구독자를 보장하나요?", a: "\"무조건 10만 보장\" 같은 허위 약속은 하지 않습니다. 하지만 철저한 시장 분석과 타겟팅을 통해 '유효 고객'을 모으는 데 집중합니다. 지금까지 진행한 프로젝트 평균 데이터를 바탕으로 예상 도달 범위와 전환 성과를 시뮬레이션하여 공유드립니다." },
-    { q: "저작권 문제는 없나요?", a: "유니버랩에서 제작하는 모든 콘텐츠(이미지, 폰트, 음원)는 상업적 이용이 가능한 라이선스를 확보하여 제작됩니다. 추후 광고 집행이나 2차 활용에 법적 문제가 전혀 발생하지 않도록 철저히 관리합니다." },
+    { q: "저작권 문제는 없나요?", a: "DCDcompany에서 제작하는 모든 콘텐츠(이미지, 폰트, 음원)는 상업적 이용이 가능한 라이선스를 확보하여 제작됩니다. 추후 광고 집행이나 2차 활용에 법적 문제가 전혀 발생하지 않도록 철저히 관리합니다." },
     { q: "비용은 어느 정도인가요?", a: "마케팅 예산과 목표 범위에 따라 다릅니다. 예산에 맞춰 가장 효율적인 미디어 믹스와 제작 편수를 제안드리니, 문의 폼을 작성해 주시면 상세 견적서를 전달드리겠습니다." }
   ];
 

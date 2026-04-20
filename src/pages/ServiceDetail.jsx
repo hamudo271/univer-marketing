@@ -26,7 +26,7 @@ const ServiceDetail = () => {
       content: {
         intro: {
           title: "알고리즘의 선택을 받는 비결",
-          text: "아무리 영상을 많이 올려도 조회수가 제자리라면 '기획'의 문제입니다. 유튜브는 더 이상 영상 창고가 아닌, 검색 엔진이자 커뮤니티입니다. 유니버랩은 채널의 정체성(Identity)을 확립하고, 시청자가 반응할 수밖에 없는 '킬러 콘텐츠'를 기획합니다. 썸네일 클릭률(CTR)과 시청 지속 시간(Retention)을 극대화하여 알고리즘의 파도를 타게 해드립니다."
+          text: "아무리 영상을 많이 올려도 조회수가 제자리라면 '기획'의 문제입니다. 유튜브는 더 이상 영상 창고가 아닌, 검색 엔진이자 커뮤니티입니다. DCDcompany은 채널의 정체성(Identity)을 확립하고, 시청자가 반응할 수밖에 없는 '킬러 콘텐츠'를 기획합니다. 썸네일 클릭률(CTR)과 시청 지속 시간(Retention)을 극대화하여 알고리즘의 파도를 타게 해드립니다."
         },
         pricing: [
           { name: "채널 진단 컨설팅", price: "550,000", vat: "VAT포함", features: ["채널 현황 분석", "경쟁사 벤치마킹", "콘텐츠 방향성 제시", "알고리즘 최적화 전략"] },
@@ -43,7 +43,7 @@ const ServiceDetail = () => {
       content: {
         intro: {
           title: "도파민을 자극하는 숏폼 전략",
-          text: "숏폼(Short-form)은 이제 선택이 아닌 필수입니다. 하지만 단순히 춤을 추거나 챌린지를 따라 하는 것만으로는 부족합니다. 브랜드의 핵심 메시지를 트렌디한 밈(Meme)과 결합하여 자연스럽게 소비되도록 만들어야 합니다. 유니버랩은 틱톡, 릴스, 유튜브 쇼츠의 생태계를 완벽하게 이해하고, '공유하고 싶은' 바이럴 영상을 만듭니다."
+          text: "숏폼(Short-form)은 이제 선택이 아닌 필수입니다. 하지만 단순히 춤을 추거나 챌린지를 따라 하는 것만으로는 부족합니다. 브랜드의 핵심 메시지를 트렌디한 밈(Meme)과 결합하여 자연스럽게 소비되도록 만들어야 합니다. DCDcompany은 틱톡, 릴스, 유튜브 쇼츠의 생태계를 완벽하게 이해하고, '공유하고 싶은' 바이럴 영상을 만듭니다."
         },
         pricing: [
           { name: "숏폼 기획/제작 (건당)", price: "330,000", vat: "VAT포함", features: ["트렌드 기반 기획", "네이티브함 살린 촬영/편집", "저작권 해결 음원"] },
@@ -60,7 +60,7 @@ const ServiceDetail = () => {
       content: {
         intro: {
           title: "돈 쓰는 광고가 아닌, 돈 버는 광고",
-          text: "좋은 상품이 있어도 고객이 모르면 팔리지 않습니다. 퍼포먼스 마케팅의 핵심은 '정확한 타겟팅'과 '설득력 있는 소재'입니다. 유니버랩은 고객의 구매 여정(Customer Journey)을 추적하여 이탈 지점을 개선하고, 구매 전환율(CVR)을 높이는 크리에이티브 소재를 끊임없이 테스트하고 최적화합니다."
+          text: "좋은 상품이 있어도 고객이 모르면 팔리지 않습니다. 퍼포먼스 마케팅의 핵심은 '정확한 타겟팅'과 '설득력 있는 소재'입니다. DCDcompany은 고객의 구매 여정(Customer Journey)을 추적하여 이탈 지점을 개선하고, 구매 전환율(CVR)을 높이는 크리에이티브 소재를 끊임없이 테스트하고 최적화합니다."
         },
         pricing: [
           { name: "소재 기획/제작", price: "550,000", vat: "VAT포함", features: ["후킹 요소 극대화", "A/B 테스트용 베리에이션", "매체별(Meta/Google) 규격 최적화"] },
@@ -77,7 +77,7 @@ const ServiceDetail = () => {
       content: {
         intro: {
           title: "하나의 팀처럼 움직이는 파트너",
-          text: "마케팅은 단기전이 아닌 장기전입니다. 유니버랩은 단순 대행사를 넘어, 귀사의 '마케팅 부서'가 되어드립니다. 브랜드 아이덴티티(BI) 정립부터 콘텐츠 마케팅, 퍼포먼스 광고까지 일관된 목소리로 고객에게 다가갑니다. 시장 진입(Go-to-Market) 전략부터 스케일업(Scale-up)까지 단계별 맞춤 솔루션을 제공합니다."
+          text: "마케팅은 단기전이 아닌 장기전입니다. DCDcompany은 단순 대행사를 넘어, 귀사의 '마케팅 부서'가 되어드립니다. 브랜드 아이덴티티(BI) 정립부터 콘텐츠 마케팅, 퍼포먼스 광고까지 일관된 목소리로 고객에게 다가갑니다. 시장 진입(Go-to-Market) 전략부터 스케일업(Scale-up)까지 단계별 맞춤 솔루션을 제공합니다."
         },
         pricing: [
           { name: "스타트업 패키지", price: "3,300,000", vat: "VAT포함", features: ["브랜드 메시지 정립", "기초 콘텐츠 세팅", "초기 마케팅 로드맵"] },
@@ -204,7 +204,7 @@ const ServiceDetail = () => {
       <section className="py-32 bg-black text-white">
         <div className="container mx-auto px-6 text-center">
            <h2 className="text-4xl md:text-6xl font-black mb-8">돈되는 유튜브,<br/>그 비결을 알고 싶으신가요?</h2>
-           <p className="text-xl text-white/70 mb-12">유니버랩 미디어의 모든 연구 성과, 이제는 당신이 주인공이 될 차례입니다.</p>
+           <p className="text-xl text-white/70 mb-12">DCDcompany 미디어의 모든 연구 성과, 이제는 당신이 주인공이 될 차례입니다.</p>
            <Link to="/contact" className="inline-flex items-center gap-3 px-10 py-5 bg-white text-black rounded-full font-bold text-lg hover:bg-accent-primary hover:text-white transition-all duration-300">
              전문상담 받기 <ArrowRight size={20} />
            </Link>

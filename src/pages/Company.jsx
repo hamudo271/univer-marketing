@@ -38,7 +38,7 @@ const Company = () => {
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">성장 파트너.</span>
             </h1>
             <p className="text-xl md:text-2xl text-text-secondary leading-relaxed font-medium max-w-3xl">
-              유니버랩 미디어는 감에 의존하는 마케팅을 하지 않습니다.<br className="hidden md:block" />
+              DCDcompany 미디어는 감에 의존하는 마케팅을 하지 않습니다.<br className="hidden md:block" />
               철저한 데이터 분석과 크리에이티브 전략으로, 비즈니스의 확실한 성장을 만들어냅니다.
             </p>
           </motion.div>
@@ -49,7 +49,7 @@ const Company = () => {
       <section className="relative py-32 bg-bg-secondary border-t border-border-primary">
         <div className="container mx-auto px-6 relative z-10">
           <div className="mb-20">
-             <h2 className="text-4xl md:text-6xl font-black text-text-primary mb-4">Why Univerlab?</h2>
+             <h2 className="text-4xl md:text-6xl font-black text-text-primary mb-4">Why DCDcompany?</h2>
              <p className="text-xl text-text-secondary">우리가 일하는 방식</p>
           </div>
 
@@ -108,13 +108,13 @@ const Company = () => {
         </div>
       </section>
 
-      {/* Univerlab System Section */}
+      {/* DCDcompany System Section */}
       <section className="relative py-32 bg-bg-secondary border-t border-border-primary">
         <div className="container mx-auto px-6 relative z-10">
           <div className="mb-20 text-center">
-            <span className="text-accent-primary font-bold tracking-widest uppercase block mb-4">Univerlab System</span>
+            <span className="text-accent-primary font-bold tracking-widest uppercase block mb-4">DCDcompany System</span>
             <h2 className="text-4xl md:text-6xl font-black text-text-primary mb-6">성공을 만드는 체계적인 시스템</h2>
-            <p className="text-xl text-text-secondary">유니버랩 미디어는 각 분야 전문가들이 유기적으로 연결되어 최상의 성과를 만들어냅니다.</p>
+            <p className="text-xl text-text-secondary">DCDcompany 미디어는 각 분야 전문가들이 유기적으로 연결되어 최상의 성과를 만들어냅니다.</p>
           </div>
           
           <div className="relative">
@@ -202,7 +202,7 @@ const Company = () => {
       <section className="py-32 bg-bg-primary border-t border-border-primary">
         <div className="container mx-auto px-6 text-center">
            <h2 className="text-4xl md:text-6xl font-black text-text-primary mb-8">준비되셨나요?<br/>이제 성장할 시간입니다.</h2>
-           <p className="text-xl text-text-secondary mb-12">유니버랩 미디어와 함께라면 가능합니다.</p>
+           <p className="text-xl text-text-secondary mb-12">DCDcompany 미디어와 함께라면 가능합니다.</p>
            <Link to="/contact" className="inline-flex items-center gap-3 px-10 py-5 bg-text-primary text-bg-primary rounded-full font-bold text-lg hover:bg-accent-primary hover:text-white transition-all duration-300 hover:scale-105">
              무료 컨설팅 신청하기 <ArrowRight size={20} />
            </Link>
