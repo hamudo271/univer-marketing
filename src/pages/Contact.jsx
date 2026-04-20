@@ -27,7 +27,7 @@ const Contact = () => {
           </TextReveal>
           <TextReveal delay={0.2}>
              <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
-              성공적인 프로젝트의 시작, DCDcompany 미디어와 함께하세요.<br/>
+              성공적인 프로젝트의 시작, DCDcompany와 함께하세요.<br/>
               문의주시면 24시간 이내에 담당자가 연락드립니다.
             </p>
           </TextReveal>
@@ -45,7 +45,7 @@ const Contact = () => {
               
               <div className="space-y-6">
                 {[
-                  { icon: <Mail className="w-6 h-6" />, title: "Email", value: "contact@dcdcompanymedia.co.kr", color: "text-blue-400", bg: "bg-blue-400/10" },
+                  { icon: <Mail className="w-6 h-6" />, title: "Email", value: "contact@dcdcompany.co.kr", color: "text-blue-400", bg: "bg-blue-400/10" },
                   { icon: <Phone className="w-6 h-6" />, title: "Phone", value: "010-2339-9321", color: "text-purple-400", bg: "bg-purple-400/10" },
                   { icon: <MapPin className="w-6 h-6" />, title: "Address", value: "서울 성동구 뚝섬로13길 38 KT&G상상플래닛 6층", color: "text-pink-400", bg: "bg-pink-400/10" },
                   { icon: <Clock className="w-6 h-6" />, title: "Business Hours", value: "Mon - Fri, 10:00 - 19:00", color: "text-emerald-400", bg: "bg-emerald-400/10" }

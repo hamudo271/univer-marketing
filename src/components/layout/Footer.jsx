@@ -31,17 +31,17 @@ const Footer = () => {
           <div className="space-y-2">
             <strong className="text-text-primary block uppercase tracking-wider mb-2">Contact</strong>
             <p>Tel: 010-2339-9321</p>
-            <p>E-mail: contact@dcdcompanymedia.co.kr</p>
+            <p>E-mail: contact@dcdcompany.co.kr</p>
           </div>
           <div className="space-y-2">
             <strong className="text-text-primary block uppercase tracking-wider mb-2">Info</strong>
-            <p>상호명: DCDcompany미디어 | 대표: 곽 현 수</p>
+            <p>상호명: DCDcompany | 대표: 곽 현 수</p>
             <p>사업자 등록 번호: 659-03-03533</p>
           </div>
         </div>
 
         <div className="mt-12 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-text-secondary">
-          <p>Copyright ⓒ 2024 DCDCOMPANY MEDIA. All Rights Reserved.</p>
+          <p>Copyright ⓒ 2024 DCDCOMPANY. All Rights Reserved.</p>
           <div className="flex gap-6">
             <Link to="/policy" className="hover:text-white transition-colors">Terms of Use</Link>
             <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>

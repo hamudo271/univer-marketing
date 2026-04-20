@@ -204,7 +204,7 @@ const ServiceDetail = () => {
       <section className="py-32 bg-black text-white">
         <div className="container mx-auto px-6 text-center">
            <h2 className="text-4xl md:text-6xl font-black mb-8">돈되는 유튜브,<br/>그 비결을 알고 싶으신가요?</h2>
-           <p className="text-xl text-white/70 mb-12">DCDcompany 미디어의 모든 연구 성과, 이제는 당신이 주인공이 될 차례입니다.</p>
+           <p className="text-xl text-white/70 mb-12">DCDcompany의 모든 연구 성과, 이제는 당신이 주인공이 될 차례입니다.</p>
            <Link to="/contact" className="inline-flex items-center gap-3 px-10 py-5 bg-white text-black rounded-full font-bold text-lg hover:bg-accent-primary hover:text-white transition-all duration-300">
              전문상담 받기 <ArrowRight size={20} />
            </Link>
